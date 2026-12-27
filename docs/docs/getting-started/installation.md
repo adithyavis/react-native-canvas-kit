@@ -17,20 +17,24 @@ These are **peer dependencies**: install them alongside the library.
 npx expo install react-native-canvas-kit @shopify/react-native-skia react-native-gesture-handler react-native-reanimated react-native-worklets
 
 # with npm
-npm install react-native-canvas-kit @shopify/react-native-skia react-native-gesture-handler react-native-reanimated react-native-worklets
+npm install react-native-canvas-kit @shopify/react-native-skia@~2.13.1 react-native-gesture-handler react-native-reanimated react-native-worklets
 
 # with yarn
-yarn add react-native-canvas-kit @shopify/react-native-skia react-native-gesture-handler react-native-reanimated react-native-worklets
+yarn add react-native-canvas-kit @shopify/react-native-skia@~2.13.1 react-native-gesture-handler react-native-reanimated react-native-worklets
 ```
 
 ### Peer dependency versions
 
-| Package                        | Version    |
-| ------------------------------ | ---------- |
-| `@shopify/react-native-skia`   | `>= 1.0.0` |
-| `react-native-gesture-handler` | `>= 2.0.0` |
-| `react-native-reanimated`      | `^4.0.0`   |
-| `react-native-worklets`        | `>= 0.5.0` |
+| Package                        | Version             |
+| ------------------------------ | ------------------- |
+| `@shopify/react-native-skia`   | `>= 2.0.0 < 2.14.0` |
+| `react-native-gesture-handler` | `>= 2.0.0`          |
+| `react-native-reanimated`      | `^4.0.0`            |
+| `react-native-worklets`        | `>= 0.5.0`          |
+
+> **Skia version**: Skia `2.14.0` removed path methods that Canvas Kit uses, so
+> stay on `2.13.x` or lower. Skia v3, published as `react-native-skia`, is not
+> supported yet.
 
 Reanimated 4 ships its worklet runtime in the separate `react-native-worklets`
 package, so install it alongside Reanimated.

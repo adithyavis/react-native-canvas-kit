@@ -12752,7 +12752,7 @@ __metadata:
     turbo: "npm:^2.8.21"
     typescript: "npm:^6.0.2"
   peerDependencies:
-    "@shopify/react-native-skia": ">=1.0.0"
+    "@shopify/react-native-skia": ">=2.0.0 <2.14.0"
     react: "*"
     react-native: "*"
     react-native-gesture-handler: ">=2.0.0"
